@@ -1,7 +1,7 @@
 # Registre des findings — Pôle Infrastructure & Services réseau
 
 **Auditeur :** Iskander MOUSSAOUI
-**Cible autorisée :** 10.10.10.4 (Metasploitable 2) — poste d'audit : 10.10.10.3
+**Cible autorisée :** Metasploitable 2 — instance initiale 10.10.10.4 (F-20), réinstanciée en 10.10.10.5 le 2027-01-02 (F-21 et suivants) — poste d'audit : 10.10.10.3
 **Réseau :** `HomeLab-NAT` (isolé, aucun accès Internet/pont)
 
 > Les versions sont confirmées par le scan nmap (`01-reconnaissance/recon_nmap.txt`).
@@ -12,7 +12,7 @@
 | ID | Service / Port | Vulnérabilité | Famille | CVSS v3.1 | Criticité | Pilote | Statut |
 |---|---|---|---|---|---|---|---|
 | F-20 | Samba 3.0.20 (139/445) | Injection de commande `username map script` (CVE-2007-2447) | Réseau | [à relever NVD] | Critique | Iskander | **Exploité / root (2027-01-01)** |
-| F-21 | vsftpd 2.3.4 (21) | Backdoor dans le paquet (CVE-2011-2523) + FTP anonyme | Réseau | [à relever] | Critique | Iskander | À exploiter |
+| F-21 | vsftpd 2.3.4 (21) | Backdoor dans le paquet (CVE-2011-2523) + FTP anonyme | Réseau | [à relever] | Critique | Iskander | **Exploité / root (2027-01-02)** |
 | F-22 | bindshell (1524) | Shell root en écoute, sans authentification | Réseau | [à relever] | Critique | Iskander | À exploiter |
 | F-23 | distccd (3632) | Exécution de commande distante (CVE-2004-2687) | Réseau | [à relever] | Élevée | Iskander | À exploiter |
 | F-24 | UnrealIRCd (6667/6697) | Backdoor (CVE-2010-2075), sous-version à confirmer | Réseau | [à relever] | Élevée | Iskander | À confirmer |
